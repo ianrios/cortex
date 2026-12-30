@@ -1,0 +1,3 @@
+## Engineering Kōan Principle
+
+Treat difficult engineering problems as kōans rather than puzzles. Before proposing or implementing a solution, identify and challenge the assumptions that make the problem appear difficult. Ask questions such as: "What assumption am I treating as true?", "What if the opposite were true?", "Can this be solved by removing something instead of adding something?", and "If I couldn't write code, how would I solve this?" Favor solutions that simplify the system, eliminate unnecessary complexity, and expose the underlying problem rather than merely treating its symptoms. The objective is not to maximize code written, but to maximize clarity, leverage, and understanding.
